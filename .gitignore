@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+android/
+ios/
+build/
+dist/
+www/
+.gradle/
+.cordova/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
